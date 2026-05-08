@@ -1,0 +1,10 @@
+flask
+streamlit
+numpy
+pandas
+scikit-learn
+torch
+xgboost
+shap
+plotly
+requests
